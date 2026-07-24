@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\OneDrive\\Desktop\\Banker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F238D7D1-D418-4735-8AAF-90E3273912EE}|Banker\\Banker.csproj|c:\\users\\hp\\onedrive\\desktop\\banker\\banker\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F238D7D1-D418-4735-8AAF-90E3273912EE}|Banker\\Banker.csproj|solutionrelative:banker\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F238D7D1-D418-4735-8AAF-90E3273912EE}|Banker\\Banker.csproj|C:\\Users\\hp\\OneDrive\\Desktop\\Banker\\banker\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F238D7D1-D418-4735-8AAF-90E3273912EE}|Banker\\Banker.csproj|solutionrelative:banker\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F238D7D1-D418-4735-8AAF-90E3273912EE}|Banker\\Banker.csproj|C:\\Users\\hp\\OneDrive\\Desktop\\Banker\\banker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F238D7D1-D418-4735-8AAF-90E3273912EE}|Banker\\Banker.csproj|solutionrelative:banker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F238D7D1-D418-4735-8AAF-90E3273912EE}|Banker\\Banker.csproj|C:\\Users\\hp\\OneDrive\\Desktop\\Banker\\banker\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F238D7D1-D418-4735-8AAF-90E3273912EE}|Banker\\Banker.csproj|solutionrelative:banker\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F238D7D1-D418-4735-8AAF-90E3273912EE}|Banker\\Banker.csproj|C:\\Users\\hp\\OneDrive\\Desktop\\Banker\\banker\\gradientbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F238D7D1-D418-4735-8AAF-90E3273912EE}|Banker\\Banker.csproj|solutionrelative:banker\\gradientbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\Banker\\Banker\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Banker\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\Banker\\Banker\\Form1.Designer.cs",
+              "RelativeToolTip": "Banker\\Form1.Designer.cs",
+              "ViewState": "AQIAAJwBAAAAAAAAAAAcwKkBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T04:09:31.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\Banker\\Banker\\Form1.cs",
+              "RelativeDocumentMoniker": "Banker\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\Banker\\Banker\\Form1.cs",
+              "RelativeToolTip": "Banker\\Form1.cs",
+              "ViewState": "AQIAAOMAAAAAAAAAAAAWwAwBAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T04:09:31.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\Banker\\Banker\\Form1.cs",
+              "RelativeDocumentMoniker": "Banker\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\Banker\\Banker\\Form1.cs [Design]",
+              "RelativeToolTip": "Banker\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T04:09:32.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GradientButton.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\Banker\\Banker\\GradientButton.cs",
+              "RelativeDocumentMoniker": "Banker\\GradientButton.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\Banker\\Banker\\GradientButton.cs",
+              "RelativeToolTip": "Banker\\GradientButton.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACMAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000587|",
+              "WhenOpened": "2024-05-22T04:09:31.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\Banker\\Banker\\Program.cs",
+              "RelativeDocumentMoniker": "Banker\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\Banker\\Banker\\Program.cs",
+              "RelativeToolTip": "Banker\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T04:09:31.602Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
